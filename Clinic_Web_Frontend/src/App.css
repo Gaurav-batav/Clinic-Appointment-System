@@ -1,0 +1,420 @@
+
+.container {
+  margin-top: 100px;
+}
+.navbar{
+  margin-top: -150px;
+  padding-top: 200px;
+}
+  .heading {
+    display: inline-block; /* Ensures the width fits the text by default */
+    font-family: 'Poppins', sans-serif; /* Modern font */
+    font-size: 2.3rem; /* Larger font size for emphasis */
+    font-weight: 700; /* Bold font */
+    color: #4CAF50; /* Theme color (adjust as needed) */
+    margin: 20px 0; /* Add consistent spacing */
+    text-align: center; /* Center-align the heading */
+    line-height: 1.2; /* Line height for better readability */
+    text-transform: uppercase; /* Optional: Make text uppercase */
+    letter-spacing: 2px; /* Add spacing between letters */
+    border-bottom: 3px solid #4CAF50; /* Optional: Underline the heading */
+    padding-bottom: 6px; /* Add space below the text */
+}
+.form-title{
+  font-size: 28px !important;
+  font-weight:bolder !important;
+  color:#DD8036 !important;
+}
+/* Remove up-down arrows in input field */
+input[type="number"]::-webkit-inner-spin-button,
+input[type="number"]::-webkit-outer-spin-button {
+  -webkit-appearance: none;
+}
+/*----- HOME SECTION (navbar,backgroundIMG,home.jsx)--------*/
+
+.headinghome{
+ margin: 450px 0 0 300px;
+}
+.home-container {
+  width: 100%;
+  height: 100vh; /* Full viewport height */
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  transition: background-image 0.5s ease-in-out;
+}
+
+/* Headline Styling */
+.overlay h1 {
+  font-size: 1.4rem; /* Default for small screens */
+  font-weight: bold;
+  margin-bottom: 10px;
+  color: white;
+}
+
+@media screen and (min-width: 1200px) {
+  .overlay {
+    display: none;
+  }
+  /* Other styles */
+  .navbar .p-5 {
+    padding: 10px;
+  }
+  .navbar h1 {
+    font-size: 1.5rem;
+  }
+  .navbar nav a {
+    font-size: 1rem;
+  }
+  .homenavbar{
+    margin-top: 10px;
+  }
+  .my-button,
+  .delete-button {
+    width: 100%;
+    margin-bottom: 10px;
+  }
+  .custom-table thead th,
+  .custom-table tbody td {
+    font-size: 0.9rem;
+    padding: 8px;
+  }
+}
+
+@media screen and (min-width: 576px) and (max-width: 1200px) {
+  .homenavbar {
+    display: none;
+  }
+  .homenavbartbtn{
+    display: none;
+  }
+  .homenavbarheading {
+    font-size: 1.8rem !important;
+  }
+  .navbar h1 {
+    font-size: 1.3rem;
+  }
+  .navbar .hidden {
+    display: block;
+  }
+  .container {
+    padding: 10px;
+  }
+  .custom-table {
+    font-size: 0.8rem;
+  }
+  .my-button,
+  .delete-button {
+    font-size: 0.8rem;
+    padding: 6px 12px;
+  }
+  .overlay{
+    margin-top: 700px ;
+  }
+}
+
+@media screen and (max-width: 576px) {
+
+  .homenavbar {
+    display: none;
+  }
+  .homenavbarheading {
+    font-size: 16px !important;
+  }
+  .adminnavbar {
+    display: none;
+  }
+  .homenavbartbtn {
+    display: none;
+  }
+  .custom-table thead th,
+  .custom-table tbody td {
+    font-size: 0.7rem;
+    padding: 6px;
+  }
+  .btn {
+    font-size: 0.7rem;
+    padding: 4px 10px;
+  }
+  .overlay{
+    margin-top: 400px;
+  }
+  .homeappointmentheading{
+    font-size: 1.2rem !important;
+  }
+}
+
+/*ABOUT SECTON*/
+
+.aboutsection{
+  margin-top: -50px;
+}
+@media screen and (min-width: 1200px) {
+
+  .aboutsection{
+    margin : -25px 0 -250px 0  ;
+  }
+  .aboutsectionpara{
+    margin-bottom: 150px;    
+  }
+}
+
+@media screen and (min-width: 576px) and (max-width: 1200px){
+
+  .aboutsection{
+    margin: -10px 0 -250px 0;
+  }
+  .about-heading{
+    margin-left: 250px;
+  }
+  .aboutsectionimg{
+    margin-bottom: 100px;
+  }
+  .aboutsectionpara{
+    margin-top: -40px;    
+  }
+}
+
+@media screen and (max-width: 576px) {
+
+  .aboutsection{
+    margin: -30px 0 -250px 0;
+  }
+  .about-heading{
+    margin: 0 0 0 45px;
+  }
+  .aboutsectionimg{
+    margin-bottom: 50px;
+  }
+  .aboutsectionpara{
+    margin-top: -40px;    
+  }
+}
+
+/*DOCTOR SECTION*/
+
+  .doctorsection{
+  margin-top: -70px;
+  }
+  @media screen and (min-width: 1200px) {
+    .doctorsection{
+      margin-bottom: -250px;
+    }
+  }
+
+@media screen and (min-width: 576px) and (max-width: 1200px){
+  .doctorsection{
+    margin: -250px 0 -400px 0;
+  }
+}
+
+@media screen and (max-width: 576px) {
+  .doctorsection{
+    margin: -95px 0 -200px 0;
+  }
+}
+
+/*SERVICE SECTION*/
+
+   .servicesection{
+     margin-top: -70px;
+   }
+
+   @media screen and (min-width: 1200px) {
+    .servicesection{
+      margin: -90px 0 -280px 0;
+    }
+  }
+
+@media screen and (min-width: 576px) and (max-width: 1200px){
+
+  .servicesection{
+    margin: -40px 0 -180px 0;
+  }
+}
+
+@media screen and (max-width: 576px) {
+  .servicesection{
+    margin-bottom: -30px;
+  }
+  .service-heading{
+    margin-bottom: -50px;
+  }
+}
+
+/*BLOG SECTION*/
+
+.blogsection{
+  margin-top: -30px;
+}
+
+@media screen and (max-width: 576px) {
+
+  .blogsection{
+    margin-top: -80px;
+  }
+  .heading-blog{
+    margin-bottom: -30px;
+  }
+}
+
+/*FOOTER SECTION*/
+
+  .copyright{
+    margin-bottom: -20px;
+  }
+
+@media screen and (max-width: 576px) {
+  .f1{
+    margin-right: 200px;
+    text-align: center;
+  }
+  .f2{
+    margin: -133px 0 0 175px;
+    text-align: center;
+  }
+  .f3{
+    margin: 40px 0 0 -20px;
+    text-align: center;
+  }
+}
+
+/*---------------ADMIN SECTION----------------------*/
+
+.btn-style {
+  color: white; /* White text */
+  border: none; /* No border */
+  padding: 10px 20px; /* Compact padding for a clean look */
+  border-radius: 8px; /* Rounded corners */
+  font-size: 16px; /* Font size similar to the image */
+  cursor: pointer; /* Pointer cursor on hover */
+  transition: background-color 0.3s ease; /* Smooth transition */
+}
+
+/* Hover effect */
+.btn-style:hover {
+  background-color: #b45309; /* Slightly darker orange on hover */
+}
+
+/* Parent container for alignment */
+.mb-3 {
+  display: flex;
+  justify-content: space-between; /* Left and right alignment */
+  align-items: center; /* Vertical alignment */
+}
+
+/*----- TABLE CSS--------*/
+
+.custom-table th,
+.custom-table td {
+  padding: 8px; /* Adjust padding as needed */
+  font-size: 16px; /* Adjust font size for better fit */
+  text-align: center; /* Center-align the text */
+}
+.custom-table th {
+  background-color: #f7dc6f ; /* Light gray for table headers */
+}
+.custom-table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+@media screen and (min-width: 1200px) {
+
+    .appointment-heading{
+      margin-left: 400px;
+   }
+   .doctor-heading{
+    margin-left: 480px
+   }
+   .admin-heading{
+    margin-left: 480px
+   }
+   .custom-table {
+    font-size: 16px;
+  }
+}
+
+@media screen and (min-width: 576px) and (max-width: 1200px){
+  
+  .adminnavbartbtn{
+    display: none;
+  }
+  .navbar h1 {
+    font-size: 1.8rem;
+  }
+  .appointment-heading{
+    font-size: 35px;
+    margin-left: 200px;
+  }
+  .doctor-heading ,
+  .admin-heading {
+    font-size: 35px;
+    margin-left: 260px;
+  }
+  .adminnavbar{
+    display: none;
+  }
+  .custom-table {
+    font-size: 14px;
+  }
+  .custom-table th,
+  .custom-table td {
+    white-space: nowrap; /* Prevent wrapping */
+    padding: 8px 12px;
+  }
+  .table-wrapper {
+    overflow-x: auto; /* Horizontal scrolling */
+  }
+}
+
+@media screen and (max-width: 576px) {
+  .navbar h1 {
+    margin-left: -20px;
+    font-size: 1.2rem;
+  }
+  .appointment-heading{
+    font-size: 25px;
+    margin-left: 60px;
+  }
+  .doctor-heading {
+    font-size: 25px;
+    margin-left: 110px;
+  }
+  .admin-heading {
+    font-size: 25px;
+    margin-left: 120px;
+  }
+  .table-wrapper {
+    overflow-x: auto;
+    -webkit-overflow-scrolling: touch; /* For smooth scrolling on mobile */
+  }
+  .custom-table {
+    font-size: 12px;
+    min-width: 600px; /* Ensure table doesn't shrink too much */
+  }
+  .custom-table th,
+  .custom-table td {
+    white-space: nowrap; /* Prevent text wrapping */
+  }
+  .custom-table button {
+    padding: 5px 8px;
+    font-size: 11px;
+  }
+  .searchappointmentbtn{
+    font-size: 13px;
+    padding: 5px 8px;
+  }
+}
+
+/*PATIENT SECTION*/
+
+.patientbtn{
+  margin-left: 1032px;
+}
+.patient-heading{
+  margin-left: 380px;
+}
